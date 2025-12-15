@@ -1,0 +1,260 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #0b0b0b;
+  line-height: 1.6;
+}
+
+/* BOTÃO */
+.btn {
+  background: #0b0b0b;
+  color: #fff;
+  padding: 14px 32px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.btn:hover {
+  background: #1a1a1a;
+  transform: translateY(-2px);
+}
+
+/* HERO */
+.hero {
+  height: 95vh;
+  background: linear-gradient(
+    rgba(0,0,0,0.65),
+    rgba(0,0,0,0.85)
+  ), url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.hero-content p {
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+/* SEÇÕES */
+section {
+  padding: 90px 10%;
+}
+
+section h2 {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 60px;
+}
+
+/* SERVIÇOS */
+.servicos-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+}
+
+.servico {
+  background: #f8f8f8;
+  padding: 35px 25px;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.servico:hover {
+  transform: translateY(-8px);
+}
+
+.servico h3 {
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+}
+
+.servico span {
+  display: block;
+  margin-top: 15px;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+/* AGENDAMENTO */
+.agendamento form {
+  max-width: 520px;
+  margin: auto;
+  background: #f8f8f8;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+.agendamento label {
+  display: block;
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+.agendamento select,
+.agendamento input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: none;
+}
+
+#endereco-container {
+  display: none;
+}
+
+/* SOBRE */
+.sobre-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.sobre-container img {
+  width: 320px;
+  border-radius: 20px;
+}
+
+.sobre-container p {
+  max-width: 500px;
+  font-size: 1.05rem;
+}
+
+/* GALERIA */
+.galeria-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.galeria-container img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+/* LOCALIZAÇÃO */
+.localizacao iframe {
+  width: 100%;
+  height: 320px;
+  border-radius: 20px;
+  margin-top: 25px;
+}
+
+/* FOOTER */
+footer {
+  background: #0b0b0b;
+  color: #fff;
+  text-align: center;
+  padding: 25px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  section {
+    padding: 70px 6%;
+  }
+
+  .sobre-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+.logo {
+  width: 260px;
+  margin-bottom: 25px;
+  opacity: 0;
+  animation: fadeIn 1.5s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.localizacao {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.localizacao h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.localizacao p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.map-container {
+  max-width: 900px;
+  margin: 0 auto;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 64px;
+  height: 64px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  z-index: 999;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.whatsapp-float img {
+  width: 34px;
+  height: 34px;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.35);
+}
+input, select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
